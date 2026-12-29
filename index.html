@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doyle Suen</title>
+  <meta name="description" content="Doyle Suen 的个人主页：开关磁阻电机控制与基于模型的设计">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#top">Doyle Suen</a>
+    <nav>
+      <a href="#about">关于</a>
+      <a href="#projects">项目</a>
+      <a href="#contact">联系</a>
+      <button id="theme" aria-label="切换深浅色">◐</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">你好，我是</p>
+      <h1>Doyle Suen</h1>
+      <p class="lead">我做电机控制，目前专注于开关磁阻电机（SRM），用基于模型的设计（MBD）把控制算法、驱动和硬件连成一套完整方案。</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">查看项目</a>
+        <a class="btn" href="#contact">联系我</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>关于我</h2>
+      <p>我关注电机控制从模型到实物的全过程：先建模和仿真，再写成代码，最后在驱动电路和硬件上实现。这里会记录我的项目和过程中的思考。</p>
+      <ul class="tags">
+        <li>SRM 控制</li>
+        <li>基于模型的设计（MBD）</li>
+        <li>嵌入式代码</li>
+        <li>电机驱动</li>
+        <li>硬件设计</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>项目</h2>
+      <article class="card">
+        <p class="status">进行中</p>
+        <h3>基于 MBD 的开关磁阻电机控制方案</h3>
+        <p>开关磁阻电机结构简单、坚固耐用，但磁路非线性强，转矩脉动明显，控制难度较高。本项目采用基于模型的设计方法，以模型贯穿算法、代码、驱动与硬件，搭建一套完整的 SRM 控制方案。</p>
+        <dl class="parts">
+          <div><dt>控制代码</dt><dd>从控制模型出发，实现运行在控制器上的嵌入式程序。</dd></div>
+          <div><dt>驱动</dt><dd>按转子位置控制各相绕组的通断与电流。</dd></div>
+          <div><dt>硬件设计</dt><dd>设计承载控制与功率驱动的电路。</dd></div>
+        </dl>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>联系</h2>
+      <p>欢迎交流与合作。</p>
+      <ul class="links">
+        <li><a href="https://github.com/Doyle-Sun">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Doyle Suen</footer>
+  <script src="script.js"></script>
+</body>
+</html>
